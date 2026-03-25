@@ -1,2 +1,2 @@
-# git-practice-demo
+# git-sandbox
 My Git practice sandbox
